@@ -4,7 +4,19 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import sklearn
 
-print("Python setup successful!")
-print("NumPy:", np.__version__)
-print("Pandas:", pd.__version__)
-print("Scikit-learn:", sklearn.__version__)
+# My Python Practice
+
+name = "Sannidhya"
+internship = "L&T Internship"
+
+print("Hello,", name)
+print("Welcome to", internship)
+
+# Basic calculations
+a = 20
+b = 10
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
