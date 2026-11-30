@@ -1,7 +1,16 @@
-@"
+
+
+# Python virtual environments
 .venv/
+.venv*/
+
+# Python cache files
 __pycache__/
 *.pyc
+
+# Environment variables and secrets
 .env
+
+# Jupyter files
 .ipynb_checkpoints/
-"@ | Set-Content .gitignore
+.github/copilot-memories.jsonl
