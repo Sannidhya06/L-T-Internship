@@ -1,0 +1,6 @@
+ticket_id,customer_name,service_date,issue_description,status
+101,Rahul,2026-12-05,AC not cooling,OPEN
+102,Priya,2026-12-04,Water leakage,IN_PROGRESS
+103,Amit,2026-12-03,Motor not working,CLOSED
+104,Neha,2026-12-02,Refrigerator not cooling,OPEN
+105,Kiran,2026-12-01,Fan making noise,OPEN
