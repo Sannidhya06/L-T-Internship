@@ -1,0 +1,21 @@
+sample_id,equipment,urgency,hospital,next_action
+S01,MRI machine,critical,City Care Hospital,Arrange immediate technical inspection and escalate the MRI outage.
+S02,CT scanner,critical,Greenfield Medical Center,Dispatch emergency service engineer to inspect power fault and restore CT scanner.
+S03,ventilator,critical,Mercy Heart Hospital,Remove ventilator from service immediately and escalate life-support failure.
+S04,portable X-ray machine,high,,Inspect power fault causing shutdowns and prioritize repair to prevent ward delays.
+S05,ultrasound machine,medium,Lotus General Hospital,Schedule diagnostic troubleshooting for intermittent freezing during Doppler mode.
+S06,automated blood analyzer,high,Sunrise Hospital,Pause clinical reporting and prioritize calibration and repair of the analyzer.
+S07,patient monitor,low,Apollo Metro Clinic,Log cosmetic bezel scratch for review during routine maintenance.
+S08,dialysis machine,high,Riverdale Care Hospital,Take dialysis machine #3 out of service and inspect the rear hose leak.
+S09,infusion pump,critical,,Unplug and isolate the infusion pump immediately and escalate electrical hazard.
+S10,defibrillator,critical,Summit Regional Hospital,Remove defibrillator from clinical readiness and replace or service the battery urgently.
+S11,centrifuge,medium,Horizon Health Hospital,Schedule repair for excessive vibration while using the backup centrifuge.
+S12,,medium,Oakwood General Hospital,Identify the specific unit in room 302 and perform an initial inspection.
+S13,anesthesia workstation,low,Metro Trauma Hospital,Schedule the annual preventive maintenance checklist for next month.
+S14,surgical suction unit,critical,,Quarantine the suction unit and arrange urgent inspection to restore vacuum function.
+S15,,medium,,Clarify which equipment is affected and collect symptoms before dispatching service.
+S16,pulse oximeter,medium,Coastal Medical Hospital,Schedule replacement or tightening of the loose cable clip.
+S17,autoclave sterilizer,high,Valley Care Hospital,Escalate repair for the temperature fault to restore sterilization cycles.
+S18,X-ray machine,low,Lifeline Hospital,Log the preview watermark issue for the next software or maintenance check.
+S19,patient monitor,critical,,Switch to a backup monitor immediately and escalate the ECG display failure.
+S20,CT scanner,critical,Silverline Hospital,Dispatch emergency technical support immediately to restore the CT scanner.

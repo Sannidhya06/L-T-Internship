@@ -1,0 +1,1 @@
+prompt_version,sample_id,expected_equipment,predicted_equipment,equipment_match,expected_urgency,predicted_urgency,urgency_match,expected_hospital,predicted_hospital,hospital_match,expected_next_action,predicted_next_action,next_action_match,exact_match,error
