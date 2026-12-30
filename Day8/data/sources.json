@@ -1,0 +1,25 @@
+{
+  "pdfs": [
+    {
+      "filename": "mhra_managing_medical_devices.pdf",
+      "title": "Managing Medical Devices: Guidance for healthcare and social services organisations",
+      "publisher": "Medicines and Healthcare products Regulatory Agency (MHRA), UK",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6089dc938fa8f51b91f3d82f/Managing_medical_devices.pdf",
+      "landing_page": "https://www.gov.uk/government/publications/managing-medical-devices"
+    },
+    {
+      "filename": "mhra_medical_device_software_apps.pdf",
+      "title": "Medical device stand-alone software including apps (including IVDMDs)",
+      "publisher": "Medicines and Healthcare products Regulatory Agency (MHRA), UK",
+      "source_url": "https://assets.publishing.service.gov.uk/media/6abf6c8c943e890cb55e5e52/Medical_device_stand-alone_software_including_apps__including_IVDMDs.pdf",
+      "landing_page": "https://www.gov.uk/government/publications/medical-devices-software-applications-apps"
+    },
+    {
+      "filename": "mhra_bed_rails_guidance.pdf",
+      "title": "Bed rails: management and safe use",
+      "publisher": "Medicines and Healthcare products Regulatory Agency (MHRA), UK",
+      "source_url": "https://assets.publishing.service.gov.uk/media/64ede752da84510014632343/Bed_rails_guidance.pdf",
+      "landing_page": "https://www.gov.uk/guidance/bed-rails-management-and-safe-use"
+    }
+  ]
+}
