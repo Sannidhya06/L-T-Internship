@@ -1,0 +1,52 @@
+[
+  {
+    "query_id": "Q01",
+    "query": "When should the hospital schedule routine servicing for its MRI scanner?",
+    "expected_faq_id": "FAQ001"
+  },
+  {
+    "query_id": "Q02",
+    "query": "There is a sudden magnet quench warning in the MRI suite—how do we evacuate safely?",
+    "expected_faq_id": "FAQ002"
+  },
+  {
+    "query_id": "Q03",
+    "query": "Our CT images have circular rings appearing after scans; what might be wrong?",
+    "expected_faq_id": "FAQ007"
+  },
+  {
+    "query_id": "Q04",
+    "query": "A bedside mobile X-ray keeps powering off during exposures; what steps should we take?",
+    "expected_faq_id": "FAQ010"
+  },
+  {
+    "query_id": "Q05",
+    "query": "The breathing machine in critical care stopped cycling and no alarm went off!",
+    "expected_faq_id": "FAQ014"
+  },
+  {
+    "query_id": "Q06",
+    "query": "Why does the oxygen saturation number on the bedside screen jump around or drop out?",
+    "expected_faq_id": "FAQ019"
+  },
+  {
+    "query_id": "Q07",
+    "query": "We see dark vertical stripes on our ultrasound scan—could the probe be damaged?",
+    "expected_faq_id": "FAQ024"
+  },
+  {
+    "query_id": "Q08",
+    "query": "What is the distinction between a standard AMC contract and a comprehensive CMC plan?",
+    "expected_faq_id": "FAQ042"
+  },
+  {
+    "query_id": "Q09",
+    "query": "A machine is giving off sparks and a smoky burning smell—what do we do right now?",
+    "expected_faq_id": "FAQ036"
+  },
+  {
+    "query_id": "Q10",
+    "query": "The lab sterilizer won't heat up enough to sterilize surgical tools properly.",
+    "expected_faq_id": "FAQ039"
+  }
+]

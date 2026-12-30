@@ -1,0 +1,302 @@
+[
+  {
+    "faq_id": "FAQ001",
+    "category": "MRI Machines",
+    "question": "How frequently should an MRI machine undergo preventive maintenance?",
+    "answer": "An MRI scanner should undergo comprehensive preventive maintenance every 3 to 6 months, including helium level checks, gradient coil calibration, RF shielding inspection, and cryocooler performance testing."
+  },
+  {
+    "faq_id": "FAQ002",
+    "category": "MRI Machines",
+    "question": "What should staff do if the MRI magnet room experiences a sudden quench alarm?",
+    "answer": "Evacuate the patient and all personnel from the scan room immediately, close the RF door, trigger the emergency exhaust if needed, keep everyone clear of the vent pipe, and notify biomedical engineering and the OEM emergency hotline."
+  },
+  {
+    "faq_id": "FAQ003",
+    "category": "MRI Machines",
+    "question": "Why are MRI scans showing ghosting or banding artifacts on images?",
+    "answer": "Ghosting or banding artifacts are commonly caused by patient motion, loose RF coils, magnetic field inhomogeneity, or electromagnetic interference from an unsealed door. Re-check coil connectors, verify the RF door latch, and log a service ticket if artifacts persist."
+  },
+  {
+    "faq_id": "FAQ004",
+    "category": "MRI Machines",
+    "question": "How is liquid helium consumption monitored on superconducting MRI scanners?",
+    "answer": "Biomedical staff should record the helium percentage from the system console daily and review cold-head temperature logs weekly. Any drop below the vendor threshold or rise in pressure requires an immediate cryogen service request."
+  },
+  {
+    "faq_id": "FAQ005",
+    "category": "MRI Machines",
+    "question": "Can standard ferromagnetic wheelchairs or oxygen cylinders enter the MRI Zone IV room?",
+    "answer": "No. Only MR-conditional or MR-safe equipment clearly labeled by the manufacturer may enter Zone IV. All ferromagnetic items pose a severe projectile hazard and must remain outside the screened doorway."
+  },
+  {
+    "faq_id": "FAQ006",
+    "category": "CT Scanners",
+    "question": "When is daily warm-up and air calibration required for a CT scanner?",
+    "answer": "Perform the automated tube warm-up and air calibration every morning before scanning the first patient, and again if the scanner remains idle for more than four hours or after any X-ray tube replacement."
+  },
+  {
+    "faq_id": "FAQ007",
+    "category": "CT Scanners",
+    "question": "What causes ring artifacts in reconstructed CT images?",
+    "answer": "Ring artifacts typically indicate a faulty, drifting, or poorly calibrated detector channel. Run a fresh air calibration first; if the rings remain visible on the water phantom test, escalate to field service for detector module replacement."
+  },
+  {
+    "faq_id": "FAQ008",
+    "category": "CT Scanners",
+    "question": "What immediate action should be taken if a CT scanner fails to boot after a power surge?",
+    "answer": "Keep the breaker off briefly, verify UPS battery status and facility mains stability, and avoid repeated hard power cycles. Log a critical downtime ticket so biomedical engineering can inspect the power distribution unit and console boards."
+  },
+  {
+    "faq_id": "FAQ009",
+    "category": "CT Scanners",
+    "question": "How often should CT radiation dose output (CTDI) be independently verified?",
+    "answer": "An accredited medical physicist should verify CTDI and image quality metrics annually, and immediately after any major repair involving the X-ray tube, collimator, or generator."
+  },
+  {
+    "faq_id": "FAQ010",
+    "category": "X-Ray Machines",
+    "question": "How should staff handle a portable X-ray unit that keeps shutting down mid-exposure?",
+    "answer": "Stop using the unit on patients, plug it into a verified wall outlet to assess battery charge, check the battery health indicator, and submit a high-priority service ticket for power-supply and capacitor testing."
+  },
+  {
+    "faq_id": "FAQ011",
+    "category": "X-Ray Machines",
+    "question": "How frequently should digital X-ray flat-panel detectors be calibrated?",
+    "answer": "Run gain and offset calibrations monthly or whenever recommended by the manufacturer. Perform a full detector linearity and defective-pixel inspection during semi-annual preventive maintenance."
+  },
+  {
+    "faq_id": "FAQ012",
+    "category": "X-Ray Machines",
+    "question": "What causes a mismatch between the X-ray light field and the actual radiation beam?",
+    "answer": "Collimator mirror misalignment or bulb replacement shifts can distort the light field. Remove the room from routine use and request biomedical engineering to perform a beam-alignment test and collimator recalibration."
+  },
+  {
+    "faq_id": "FAQ013",
+    "category": "X-Ray Machines",
+    "question": "What should be checked if exported X-ray preview images show faint watermarks or streaks?",
+    "answer": "Verify PACS export presets, clean the detector surface of contrast residue, and review software overlay settings. If diagnostic DICOM frames are unaffected, log a low-priority ticket for the next maintenance cycle."
+  },
+  {
+    "faq_id": "FAQ014",
+    "category": "Ventilators",
+    "question": "What should happen immediately if an ICU ventilator stops cycling or its alarm fails?",
+    "answer": "Switch the patient to manual bag-valve ventilation or a backup ventilator immediately. Quarantine the faulty ventilator with an 'Out of Service' tag and dispatch critical biomedical engineering support."
+  },
+  {
+    "faq_id": "FAQ015",
+    "category": "Ventilators",
+    "question": "How often should ventilator pre-use self-tests and leak checks be performed?",
+    "answer": "Complete the automated pre-use circuit leak test, flow-sensor check, and alarm verification before every new patient connection and after changing the breathing circuit or expiratory cassette."
+  },
+  {
+    "faq_id": "FAQ016",
+    "category": "Ventilators",
+    "question": "When do ventilator oxygen cells and internal backup batteries need replacement?",
+    "answer": "Most galvanic oxygen cells require replacement every 12 months or when calibration fails, while internal lithium-ion or lead-acid backup batteries should be load-tested semi-annually and replaced every 2 to 3 years."
+  },
+  {
+    "faq_id": "FAQ017",
+    "category": "Ventilators",
+    "question": "How should staff clear a persistent low tidal volume alarm on a ventilator?",
+    "answer": "Confirm patient stability first, then inspect the breathing circuit for disconnected tubing, cracked humidification chambers, loose water traps, or endotracheal cuff leaks. If the alarm persists after circuit replacement, escalate for flow-sensor calibration."
+  },
+  {
+    "faq_id": "FAQ018",
+    "category": "Patient Monitors",
+    "question": "What should clinicians do if a bedside patient monitor stops displaying ECG waveforms?",
+    "answer": "Assess the patient directly and attach a backup monitor right away. Then inspect ECG electrode contact, lead cable continuity, and the ECG module latch; if the display remains blank, remove the monitor from service and file a critical ticket."
+  },
+  {
+    "faq_id": "FAQ019",
+    "category": "Patient Monitors",
+    "question": "Why do pulse oximeter readings flicker intermittently on a patient monitor?",
+    "answer": "Flickering SpO2 readings are often caused by loose probe clips, damaged sensor cables, poor peripheral perfusion, or bright ambient light. Reposition or swap the probe cable first, and order a replacement accessory if the issue continues."
+  },
+  {
+    "faq_id": "FAQ020",
+    "category": "Patient Monitors",
+    "question": "Is a small scratch on the plastic bezel of a patient monitor considered urgent?",
+    "answer": "No. Minor cosmetic scratches on the outer housing that do not affect display readability, alarms, or electrical insulation are logged as low priority and inspected during the next scheduled preventive maintenance visit."
+  },
+  {
+    "faq_id": "FAQ021",
+    "category": "Patient Monitors",
+    "question": "How often should NIBP blood-pressure modules on patient monitors be accuracy-tested?",
+    "answer": "Verify non-invasive blood pressure accuracy, cuff inflation rate, and overpressure relief valves annually using a calibrated NIBP simulator, or sooner if clinicians report inconsistent readings."
+  },
+  {
+    "faq_id": "FAQ022",
+    "category": "Ultrasound Machines",
+    "question": "What should be done if an ultrasound machine freezes briefly during Doppler mode?",
+    "answer": "Save completed exams, reboot the system cleanly, and note the active probe and software mode. Submit a medium-priority diagnostic ticket so engineers can check thermal logs, RAM health, and Doppler software patches."
+  },
+  {
+    "faq_id": "FAQ023",
+    "category": "Ultrasound Machines",
+    "question": "How should ultrasound transducer probes be cleaned and inspected after each exam?",
+    "answer": "Wipe away gel with a soft cloth and use only manufacturer-approved low- or high-level disinfectants suitable for the probe lens. Inspect the cable jacket and strain relief for cracks before storing the probe in its holder."
+  },
+  {
+    "faq_id": "FAQ024",
+    "category": "Ultrasound Machines",
+    "question": "What causes dark vertical dropout bands on ultrasound images?",
+    "answer": "Dark vertical bands usually indicate dead piezoelectric elements inside the transducer array or a bent pin in the probe connector. Test with an alternate probe to isolate the fault and arrange repair or replacement of the affected transducer."
+  },
+  {
+    "faq_id": "FAQ025",
+    "category": "Ultrasound Machines",
+    "question": "Why should cooling air filters on portable ultrasound systems be cleaned regularly?",
+    "answer": "Dust buildup restricts airflow and causes internal overheating, which leads to sudden console slowdowns, fan noise, and premature board failure. Clean or replace removable air filters monthly according to OEM guidance."
+  },
+  {
+    "faq_id": "FAQ026",
+    "category": "Preventive Maintenance",
+    "question": "How far in advance should departments schedule annual preventive maintenance?",
+    "answer": "Coordinate annual preventive maintenance at least 30 days before the due date with biomedical engineering so clinical teams can arrange backup devices, reserve downtime windows, and order consumable PM kits in time."
+  },
+  {
+    "faq_id": "FAQ027",
+    "category": "Preventive Maintenance",
+    "question": "What documentation must be recorded after completing a preventive maintenance visit?",
+    "answer": "Record the asset ID, maintenance checklist results, measured safety test values, parts replaced, calibration certificate number, next due date, technician signature, and date of return to service in the CMMS."
+  },
+  {
+    "faq_id": "FAQ028",
+    "category": "Preventive Maintenance",
+    "question": "What is the difference between preventive maintenance and corrective maintenance?",
+    "answer": "Preventive maintenance consists of planned inspections, cleaning, and part replacements performed to avoid breakdowns, whereas corrective maintenance repairs equipment after a fault or unexpected failure has already occurred."
+  },
+  {
+    "faq_id": "FAQ029",
+    "category": "Preventive Maintenance",
+    "question": "How are preventive maintenance priorities decided when multiple devices are due together?",
+    "answer": "Risk-based scheduling prioritizes life-support equipment (ventilators, defibrillators, anesthesia machines) first, followed by critical diagnostics (MRI, CT, monitors), and finally low-risk administrative or secondary devices."
+  },
+  {
+    "faq_id": "FAQ030",
+    "category": "Preventive Maintenance",
+    "question": "Can preventive maintenance be postponed if a machine is constantly booked for patients?",
+    "answer": "Routine deferrals require documented risk approval from the department head and biomedical engineering lead. Life-support and radiation-emitting assets should never exceed regulatory inspection deadlines without an approved contingency plan."
+  },
+  {
+    "faq_id": "FAQ031",
+    "category": "Calibration & Inspections",
+    "question": "How often should hospital infusion pumps undergo flow-rate accuracy calibration?",
+    "answer": "Test volumetric and syringe infusion pumps annually using a certified infusion analyzer to verify flow-rate accuracy, occlusion alarm thresholds, and battery run-time, plus after any drop or fluid ingress event."
+  },
+  {
+    "faq_id": "FAQ032",
+    "category": "Calibration & Inspections",
+    "question": "What does an electrical safety analyzer test during biomedical equipment inspection?",
+    "answer": "An electrical safety analyzer checks protective earth ground resistance, chassis and patient leakage currents, mains polarity, and insulation resistance in accordance with IEC 60601 or IEC 62353 standards."
+  },
+  {
+    "faq_id": "FAQ033",
+    "category": "Calibration & Inspections",
+    "question": "When must a laboratory hematology analyzer be recalibrated and quarantined?",
+    "answer": "If daily quality-control samples drift outside acceptable limits or produce inconsistent cell counts, pause clinical test reporting immediately, quarantine affected runs, and perform calibration and reagent verification."
+  },
+  {
+    "faq_id": "FAQ034",
+    "category": "Calibration & Inspections",
+    "question": "What information belongs on a valid equipment calibration sticker?",
+    "answer": "A valid sticker displays the unique asset ID, calibration date, next due date, pass/fail status, and the initials or ID of the accredited engineer or calibration laboratory that performed the inspection."
+  },
+  {
+    "faq_id": "FAQ035",
+    "category": "Downtime & Troubleshooting",
+    "question": "What information should clinicians include when reporting an equipment breakdown?",
+    "answer": "Include the asset ID or serial number, exact equipment type, hospital and room/ward location, error code displayed, symptom description, whether patients are affected, and a contact extension for rapid follow-up."
+  },
+  {
+    "faq_id": "FAQ036",
+    "category": "Downtime & Troubleshooting",
+    "question": "How should staff respond if a medical device emits sparks, smoke, or a burning odor?",
+    "answer": "Move the patient to safety immediately, disconnect power only if it is safe to do so, isolate the area, activate hospital fire protocols if smoke persists, and label the unit 'Danger – Do Not Use' pending formal investigation."
+  },
+  {
+    "faq_id": "FAQ037",
+    "category": "Downtime & Troubleshooting",
+    "question": "How do you distinguish a network outage from a local equipment fault on DICOM devices?",
+    "answer": "Check whether the scanner can acquire and store images locally while only PACS transmission fails. Test other workstations on the same switch; if multiple devices lose connectivity, escalate to hospital IT networking rather than field hardware repair."
+  },
+  {
+    "faq_id": "FAQ038",
+    "category": "Downtime & Troubleshooting",
+    "question": "What should be done when a defibrillator fails its daily self-test due to a weak battery?",
+    "answer": "Immediately deploy a verified backup defibrillator to the crash cart, tag the failed unit out of service, replace the battery pack if spare stock is available, and re-run the full self-test before returning it to readiness."
+  },
+  {
+    "faq_id": "FAQ039",
+    "category": "Downtime & Troubleshooting",
+    "question": "What steps should staff take if a laboratory autoclave fails to reach sterilization temperature?",
+    "answer": "Do not release the load as sterile. Check chamber door gasket sealing, steam supply pressure, and drainage strainers, quarantine the instruments for reprocessing in another autoclave, and log a high-priority repair ticket."
+  },
+  {
+    "faq_id": "FAQ040",
+    "category": "Service Requests & SLA",
+    "question": "What is the expected response time SLA for critical life-support equipment failures?",
+    "answer": "Critical failures affecting life-support or emergency care require acknowledgment within 15 minutes, on-site biomedical response within 1 hour, and continuous status updates until service is restored or a verified backup is in place."
+  },
+  {
+    "faq_id": "FAQ041",
+    "category": "Service Requests & SLA",
+    "question": "How do I escalate an overdue vendor service ticket that is delaying patient care?",
+    "answer": "Reference the original ticket number, downtime start time, and patient impact, then notify the biomedical engineering manager and vendor service escalation desk to request priority parts dispatch or an alternate loaner unit."
+  },
+  {
+    "faq_id": "FAQ042",
+    "category": "Service Requests & SLA",
+    "question": "What is covered under an Annual Maintenance Contract (AMC) versus a Comprehensive Maintenance Contract (CMC)?",
+    "answer": "An AMC typically covers scheduled preventive maintenance and labor for inspections, while a CMC includes preventive maintenance, breakdown labor, and most replacement spare parts under a single fixed annual fee."
+  },
+  {
+    "faq_id": "FAQ043",
+    "category": "Service Requests & SLA",
+    "question": "When should a hospital raise a duplicate-ticket check before submitting a new repair request?",
+    "answer": "Search the CMMS by asset ID or room number before creating a ticket. If an open request already exists for the same fault, append updated error details as a comment instead of opening a duplicate work order."
+  },
+  {
+    "faq_id": "FAQ044",
+    "category": "Service Requests & SLA",
+    "question": "What must be verified before closing a repair ticket and returning equipment to a ward?",
+    "answer": "Confirm the original fault is resolved, complete post-repair functional and electrical safety checks, clean and disinfect the unit, obtain department acknowledgment, and update the ticket with root cause and parts used."
+  },
+  {
+    "faq_id": "FAQ045",
+    "category": "Safety & Compliance",
+    "question": "How should faulty or suspected unsafe hospital equipment be tagged out of service?",
+    "answer": "Attach a bright red 'Out of Service – Do Not Use' tag showing the date, reporter name, and brief fault summary, unplug the device if safe, and move it to the designated quarantine area away from patient beds."
+  },
+  {
+    "faq_id": "FAQ046",
+    "category": "Safety & Compliance",
+    "question": "What steps are required when a fluid leak is noticed near a dialysis machine hose?",
+    "answer": "Stop treatments on the affected station immediately, place absorbent containment pads to prevent slip and electrical hazards, isolate the machine from the water supply loop, and alert biomedical engineering to inspect the hose fittings."
+  },
+  {
+    "faq_id": "FAQ047",
+    "category": "Safety & Compliance",
+    "question": "Why must hospital staff check equipment recall notices from OEMs and regulators?",
+    "answer": "Manufacturer field safety notices and regulatory recalls identify hidden software bugs, electrical risks, or defective parts that could harm patients. Affected serial numbers must be located promptly and remediated per the notice."
+  },
+  {
+    "faq_id": "FAQ048",
+    "category": "Safety & Compliance",
+    "question": "What personal protective equipment is required during X-ray and CT radiation safety checks?",
+    "answer": "Engineers performing beam-on tests must wear calibrated lead aprons, thyroid shields, and personal dosimeters, remain behind shielded barriers whenever possible, and keep radiation exposure as low as reasonably achievable (ALARA)."
+  },
+  {
+    "faq_id": "FAQ049",
+    "category": "Safety & Compliance",
+    "question": "How should biomedical staff safely inspect a noisy or vibrating laboratory centrifuge?",
+    "answer": "Wait until the rotor comes to a complete stop before opening the lid, check tube balance and rotor lock torque, inspect rubber mounts for wear, and keep the centrifuge offline until balanced operation is verified on a test run."
+  },
+  {
+    "faq_id": "FAQ050",
+    "category": "Safety & Compliance",
+    "question": "How should obsolete medical devices containing batteries or X-ray tubes be disposed of?",
+    "answer": "Decommission the asset from the CMMS, wipe any stored patient data, remove hazardous batteries or oil-filled X-ray tubes safely, and transfer components only to certified e-waste and hazardous-material recycling vendors."
+  }
+]
