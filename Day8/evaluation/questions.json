@@ -1,0 +1,72 @@
+[
+  {
+    "question_id": "Q01",
+    "question": "What gap sizes between the bed rail, headboard, and mattress platform should be avoided to prevent entrapment?",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 14,
+    "expected_section": "What to avoid"
+  },
+  {
+    "question_id": "Q02",
+    "question": "According to the BS EN 60601-2-52:2010 dimension table, what is the minimum height of the top edge of the side rail above an uncompressed mattress?",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 25,
+    "expected_section": "Appendix 2"
+  },
+  {
+    "question_id": "Q03",
+    "question": "What common types of damage should staff inspect for when maintaining bed rails?",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 19,
+    "expected_section": "Maintenance"
+  },
+  {
+    "question_id": "Q04",
+    "question": "How should healthcare organisations maintain medical device records for audits, traceability, and investigations?",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 7,
+    "expected_section": "Records"
+  },
+  {
+    "question_id": "Q05",
+    "question": "Who should perform internal audits of a medical devices management system and report results to the board?",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 9,
+    "expected_section": "Monitoring and audit"
+  },
+  {
+    "question_id": "Q06",
+    "question": "How should healthcare organisations conduct random audits and collect user feedback on planned preventive maintenance and repairs?",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 26,
+    "expected_section": "8.1.1 Audit and review"
+  },
+  {
+    "question_id": "Q07",
+    "question": "What safety checks and decontamination steps are required when decommissioning a medical device, including power disconnection and stored data?",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 36,
+    "expected_section": "Decommissioning"
+  },
+  {
+    "question_id": "Q08",
+    "question": "When is clinical decision support software unlikely to be classified as a medical device?",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 12,
+    "expected_section": "Decision support"
+  },
+  {
+    "question_id": "Q09",
+    "question": "Do all clinical calculators that meet the definition of a medical device need to be UKCA marked?",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 40,
+    "expected_section": "Appendix 2 – Clinical calculators"
+  },
+  {
+    "question_id": "Q10",
+    "question": "How should app developers handle Field Safety Notices and vigilance warnings when apps are distributed via app stores without user registration?",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 42,
+    "expected_section": "Field Safety Notices (FSN)"
+  }
+]
