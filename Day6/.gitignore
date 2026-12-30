@@ -1,0 +1,8 @@
+# Local Qdrant vector database storage
+qdrant_storage/
+
+# Model caches and temporary artifacts
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/

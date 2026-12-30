@@ -1,0 +1,11 @@
+query_id,query,expected_faq_id,retrieved_top3_ids,top3_scores,hit_at_3
+Q01,When should the hospital schedule routine servicing for its MRI scanner?,FAQ001,FAQ001|FAQ006|FAQ002,0.6719|0.5554|0.5013,HIT
+Q02,There is a sudden magnet quench warning in the MRI suite—how do we evacuate safely?,FAQ002,FAQ002|FAQ005|FAQ001,0.7562|0.5281|0.4482,HIT
+Q03,Our CT images have circular rings appearing after scans; what might be wrong?,FAQ007,FAQ007|FAQ003|FAQ013,0.7201|0.5045|0.3876,HIT
+Q04,A bedside mobile X-ray keeps powering off during exposures; what steps should we take?,FAQ010,FAQ010|FAQ008|FAQ048,0.7286|0.4944|0.4744,HIT
+Q05,The breathing machine in critical care stopped cycling and no alarm went off!,FAQ014,FAQ014|FAQ017|FAQ002,0.6273|0.4902|0.4409,HIT
+Q06,Why does the oxygen saturation number on the bedside screen jump around or drop out?,FAQ019,FAQ019|FAQ017|FAQ018,0.4445|0.2799|0.2668,HIT
+Q07,We see dark vertical stripes on our ultrasound scan—could the probe be damaged?,FAQ024,FAQ024|FAQ023|FAQ003,0.6546|0.5151|0.4459,HIT
+Q08,What is the distinction between a standard AMC contract and a comprehensive CMC plan?,FAQ042,FAQ042|FAQ027|FAQ026,0.7414|0.2334|0.1701,HIT
+Q09,A machine is giving off sparks and a smoky burning smell—what do we do right now?,FAQ036,FAQ036|FAQ049|FAQ002,0.5528|0.3172|0.3073,HIT
+Q10,The lab sterilizer won't heat up enough to sterilize surgical tools properly.,FAQ039,FAQ039|FAQ023|FAQ045,0.6538|0.3508|0.3071,HIT
