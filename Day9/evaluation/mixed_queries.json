@@ -1,0 +1,92 @@
+[
+  {
+    "query_id": "MQ01",
+    "query": "What gap sizes above 60 mm and 120 mm should be avoided to prevent bed rail entrapment?",
+    "language": "English",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 14,
+    "expected_section": "What to avoid",
+    "relevant_chunk_ids": ["heading::mhra_bed_rails_guidance.pdf::24"]
+  },
+  {
+    "query_id": "MQ02",
+    "query": "BS EN 60601-2-52:2010 படி side rail மேல் விளிம்பு mattress-க்கு மேலே எவ்வளவு minimum height இருக்க வேண்டும்?",
+    "language": "mixed",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 25,
+    "expected_section": "Appendix 2",
+    "relevant_chunk_ids": ["heading::mhra_bed_rails_guidance.pdf::54"]
+  },
+  {
+    "query_id": "MQ03",
+    "query": "படுக்கை தண்டவாளங்களை பராமரிக்கும்போது எந்த வகையான சேதங்களை ஆய்வு செய்ய வேண்டும்?",
+    "language": "Tamil",
+    "expected_source": "mhra_bed_rails_guidance.pdf",
+    "expected_page": 18,
+    "expected_section": "Maintenance",
+    "relevant_chunk_ids": ["heading::mhra_bed_rails_guidance.pdf::38"]
+  },
+  {
+    "query_id": "MQ04",
+    "query": "மருத்துவ உபகரணங்களின் பதிவுகளை தணிக்கை மற்றும் விசாரணைகளுக்காக எவ்வாறு பராமரிக்க வேண்டும்?",
+    "language": "Tamil",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 7,
+    "expected_section": "Records",
+    "relevant_chunk_ids": ["heading::mhra_managing_medical_devices.pdf::79"]
+  },
+  {
+    "query_id": "MQ05",
+    "query": "How should adverse incidents including near misses be reported for medical devices?",
+    "language": "English",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 9,
+    "expected_section": "Reporting adverse incidents",
+    "relevant_chunk_ids": ["heading::mhra_managing_medical_devices.pdf::85"]
+  },
+  {
+    "query_id": "MQ06",
+    "query": "Section 8.1.1 Audit and review படி random audits மற்றும் user feedback எப்படி நடத்த வேண்டும்?",
+    "language": "mixed",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 26,
+    "expected_section": "8.1.1 Audit and review",
+    "relevant_chunk_ids": ["heading::mhra_managing_medical_devices.pdf::140"]
+  },
+  {
+    "query_id": "MQ07",
+    "query": "10.2.1 Erasing stored data: patient identifiable data அழிக்க BS ISO/IEC 15408 அல்லது IS5 standard ஏன் தேவை?",
+    "language": "mixed",
+    "expected_source": "mhra_managing_medical_devices.pdf",
+    "expected_page": 36,
+    "expected_section": "10.2.1 Erasing stored data",
+    "relevant_chunk_ids": ["heading::mhra_managing_medical_devices.pdf::167"]
+  },
+  {
+    "query_id": "MQ08",
+    "query": "பொது உடல்நலம் மற்றும் உடற்பயிற்சியை கண்காணிக்கும் செயலிகள் எப்போது மருத்துவ சாதனமாக கருதப்படாது?",
+    "language": "Tamil",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 12,
+    "expected_section": "Monitors fitness/health/wellbeing",
+    "relevant_chunk_ids": ["heading::mhra_medical_device_software_apps.pdf::213"]
+  },
+  {
+    "query_id": "MQ09",
+    "query": "Do clinical calculators under MEDDEV 2.1/6 that meet the medical device definition always require UKCA marking?",
+    "language": "English",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 40,
+    "expected_section": "Appendix 2 – Clinical calculators",
+    "relevant_chunk_ids": ["heading::mhra_medical_device_software_apps.pdf::260"]
+  },
+  {
+    "query_id": "MQ10",
+    "query": "MEDDEV 2.12/1 rev.8 படி Field Safety Notices (FSN) எப்போது பயனர்களுக்கு வெளியிடப்படுகிறது?",
+    "language": "mixed",
+    "expected_source": "mhra_medical_device_software_apps.pdf",
+    "expected_page": 42,
+    "expected_section": "Field Safety Notices (FSN)",
+    "relevant_chunk_ids": ["heading::mhra_medical_device_software_apps.pdf::263"]
+  }
+]

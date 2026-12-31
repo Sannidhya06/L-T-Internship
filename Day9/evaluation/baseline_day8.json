@@ -1,0 +1,29 @@
+{
+  "baseline_source": "Day8/evaluation/results.csv",
+  "day8_embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "day8_vector_db": "Qdrant (Day8/qdrant_storage)",
+  "day8_question_set": "Day8/evaluation/questions.json (10 English-only questions)",
+  "day8_results": {
+    "fixed": {
+      "collection": "day8_chunks_fixed",
+      "total_chunks": 127,
+      "avg_tokens": 495.0,
+      "min_tokens": 109,
+      "max_tokens": 500,
+      "hits": 9,
+      "total_questions": 10,
+      "hit_rate_at_3": 90.0
+    },
+    "heading": {
+      "collection": "day8_chunks_heading",
+      "total_chunks": 265,
+      "avg_tokens": 188.83,
+      "min_tokens": 1,
+      "max_tokens": 588,
+      "hits": 10,
+      "total_questions": 10,
+      "hit_rate_at_3": 100.0
+    }
+  },
+  "note": "Day 8 used 10 English-only questions over the three MHRA PDFs. Day 9 introduces a separate 10-query mixed Tamil/English evaluation set (Day9/evaluation/mixed_queries.json) grounded in the same Day 8 heading-based chunks (day8_chunks_heading), so Day 9 baseline vs. hybrid vs. reranking metrics are measured directly on the same 10 mixed queries."
+}
